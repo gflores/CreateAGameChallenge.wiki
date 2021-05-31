@@ -17,5 +17,5 @@ KinematicBody mimics the unity Rigidbody, except it does it all with scripting w
 
 You can control and create movement by changing 3 variables: ConstantForce, Drag, and Velocity.
 
-
+![Constant Force, Drag, Velocity, Position](https://user-images.githubusercontent.com/1119607/120137218-6715b400-c206-11eb-8f2b-272dfe72e674.png)
 
