@@ -26,7 +26,7 @@ You can control and create movement by changing 3 variables: ConstantForce, Drag
 
 **1: Falling object from rest, with no drag.**
 
-> Current constant force: Medium
+> Constant Force: Medium
 
 > Starting Velocity: 0
 
@@ -40,7 +40,7 @@ You can control and create movement by changing 3 variables: ConstantForce, Drag
 
 **3: Jumping against gravity**
 
-> Current constant force: Medium
+> Constant Force: Medium
 
 > Starting Velocity: Medium (opposite to the constant force)
 
@@ -48,7 +48,7 @@ You can control and create movement by changing 3 variables: ConstantForce, Drag
 
 **4: Kick a ball, then it rolls on the ground**
 
-> Current constant force: 0
+> Constant Force: 0
 
 > Starting Velocity: High
 
@@ -56,21 +56,21 @@ You can control and create movement by changing 3 variables: ConstantForce, Drag
 
 **5: Kick a ball, then it rolls (or slides) on ice**
 
-> Current constant force: 0
+> Constant Force: 0
 > Starting Velocity: High
 > Drag: Low
 
 **6: Squirrel falls with high drag and reach terminal velocity quickly**
 
->Current constant force: Medium (same as object 1)
+> Constant Force: Medium (same as object 1)
 
->Starting Velocity: 0
+> Starting Velocity: 0
 
 >Drag: High
 
 **7: Activate jetpack on an already falling object (reverse jump)**
 
-> Current constant force: Medium
+> Constant Force: Medium
 
 > Starting Velocity: Medium (opposite to the constant force)
 
