@@ -75,3 +75,30 @@ You can control and create movement by changing 3 variables: ConstantForce, Drag
 > Starting Velocity: Medium (opposite to the constant force)
 
 > Drag: 0
+
+
+# Using the Kinematic component and script
+
+![script screenshot](https://user-images.githubusercontent.com/1119607/120265625-f6889900-c2d2-11eb-971f-2cd55b34a43d.png)
+
+This script allows you to control the Current Constant Force and Current Velocity.
+
+You can also have seperate values for vertical and horizontal drag.
+
+For example a paper plane will have a high vertical drag (falls slowly), but almost no horizontal drag (it can still reach a good distance).
+
+By default it uses transform.position to move the object (the object will still detect collisions, but will go through any coliders)
+
+If you don't want to pass through colliders, you can attach a character controller and set UseCharacterController to true.
+
+That way, the object can stand on grounds and not go through walls.
+
+To actually make the KinematicBody move every frame, you have two ways:
+
+If the variable autoMove is false, the movement becomes manual.
+
+You will have to call kinematicBody.DoMove() at every frame.
+
+If the variable autoMove is true, the movement becomes automatic.
+
+kinematicBody.DoMove() will automatically be called every frames in the LateUpdate().
