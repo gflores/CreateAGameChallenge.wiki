@@ -81,17 +81,21 @@ You can control and create movement by changing 3 variables: ConstantForce, Drag
 
 ![script screenshot](https://user-images.githubusercontent.com/1119607/120265625-f6889900-c2d2-11eb-971f-2cd55b34a43d.png)
 
-This script allows you to control the Current Constant Force and Current Velocity.
+This script allows you to control the Current Constant Force and Current Velocity. Here are some additional notes:
 
-You can also have seperate values for vertical and horizontal drag.
+### Seperate values for vertical and horizontal drag.
 
 For example a paper plane will have a high vertical drag (falls slowly), but almost no horizontal drag (it can still reach a good distance).
 
-By default it uses transform.position to move the object (the object will still detect collisions, but will go through any coliders)
+### Not going through colliders
+
+By default it just uses transform.position to move the object. Therefore the object will still detect collisions, but will go through any coliders.
 
 If you don't want to pass through colliders, you can attach a character controller and set UseCharacterController to true.
 
 That way, the object can stand on grounds and not go through walls.
+
+### To move the object
 
 To actually make the KinematicBody move every frame, you have two ways:
 
